@@ -1,6 +1,7 @@
 ## Table of contents
 
 - [Overview](Home)
+- [Installation](Installation)
 - How To
    - [Getting Started](Getting-Started)
    - [Plugins Needed](CICD-Plugins)
