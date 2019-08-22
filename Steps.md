@@ -30,45 +30,7 @@ steps:
 
 ### Complex data
 
-In the `environment` section, we allow arbitrary YAML data.  This means that in addition to passing simple scalar values, you can specify configuration as a list or object.  Also note that multi-line YAML literals are also allowed (will be passed with included line breaks).  Each value will be JSON serialized.
-
-```yaml
-pipeline:
-  steps:
-    - name: my step
-      image: plugins/my_step
-      environment:
-        GREETING: hello
-        LIST:
-          - one
-          - two
-          - three
-        MAP:
-          a: x
-          b: y
-          c: z
-        LIST_OF_OBJS:
-          - name: "a"
-            value: 5
-          - name: "b"
-            value: 6
-        BODY: |
-          Hello World!
-          Something else
-          Another thing
-```
-
-The plugin environment would contain
-
-```yaml
-GREETING=hello
-MAP={“a”: “1”, “b”:”2”}
-LIST=["one","two","three"]
-LIST_OF_OBJS=[{"a": 5}, {"b":6}]
-BODY=Hello World
-Something else
-Another thing
-```
+In the `environment` section, we allow arbitrary YAML data.  This means that in addition to passing simple scalar values, you can specify configuration as a list or object.  Please refer the examples and explanation provided under [Pipeline-Fundamentals](Pipeline-Fundamentals#Configuration).
 
 ## Conditions
 We support defining conditional pipeline steps in a `when` block.  If all conditions in the `when` block evaluate to true, the step is executed, otherwise it is skipped.

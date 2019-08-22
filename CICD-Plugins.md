@@ -1,6 +1,6 @@
 # Plugins required
 
-Below plugins should be installed and bundled as part of Pipeline Engine for it to be fully up and running, before starting to use POET library.
+Below plugins are the mandatory ones for Pipeline Engine to be fully up and running, before starting to use POET library.
 
 - [credentials-binding](https://plugins.jenkins.io/credentials-binding)
 - [git](https://plugins.jenkins.io/git)

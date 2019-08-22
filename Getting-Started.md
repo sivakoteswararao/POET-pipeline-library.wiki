@@ -4,8 +4,8 @@
 
 To get started you will need to add two files to the root of your repository:
 
-1. `Jenkinsfile` : this is what bootstraps Jenkins to run our pipeline code.
-2. `pipeline.yml` : this is our pipeline definition.
+1. `Jenkinsfile` : this is what bootstraps Jenkins to run POET pipeline code.
+2. `pipeline.yml` : this is POET's pipeline definition.
 
 ### Plugins dependency
 
@@ -22,7 +22,7 @@ def wf = new com.tmobile.sre.jenkins.Workflow()
 wf.start(agent_label: "Linux")
 ```
 
-This just tells jenkins to load our code and bootstraps out pipeline.  You won't really need to deal with this from now on.
+This just tells jenkins to load the code and bootstraps out pipeline.  You won't really need to deal with this from now on.
 
 Note that any branch or revision may be specified if you want to test out specific code, e.g. `@Library('poet-pipeline@my_new_branch')`.
 

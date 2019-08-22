@@ -2,7 +2,7 @@
 
 - [Overview](Home)
 - [Installation](Installation)
-- How To
+- [How To](How-To)
    - [Getting Started](Getting-Started)
    - [Plugins Needed](CICD-Plugins)
    - [pipeline.yml](Pipeline.yml)
@@ -13,15 +13,17 @@
       - [Control Options](Steps#Control-Options)
    - [Standard Environment Variables](Standard-Environment-Variables)
    - [Pipeline Control Options](Pipeline-Control-Options)
-- Design
+   - [Templates & Includes](Templates-Includes)
+- [Design](Design)
    - [Pipeline Fundamentals](Pipeline-Fundamentals)
    - [Pipeline Templates](Pipeline-Templates)
    - [Pipeline Synopsis Json](Pipeline-State-Synopsis)
    - [Pipeline Validation](Pipeline-Validation)
    - [Step Timeout](Step-Timeout)
-- Recipes
-   - Docker
-   - Gradle
-   - Maven
-   - Python
-   - Slack
+- [Step-Containers](Step-Containers)
+   - [Docker](Step-Containers#Docker)
+   - [Gradle](Step-Containers#Gradle)
+   - [Maven](Step-Containers#Maven)
+   - [Python](Step-Containers#Python)
+   - [Slack](Step-Containers#Slack)
+- [Glossary](Glossary)
