@@ -2,6 +2,7 @@
 
 - [Overview](Home)
 - [Installation](Installation)
+- [Library Setup](Library-Setup)
 - [How To](How-To)
    - [Getting Started](Getting-Started)
    - [Plugins Needed](CICD-Plugins)
